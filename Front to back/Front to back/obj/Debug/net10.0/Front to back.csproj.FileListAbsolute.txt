@@ -1,0 +1,39 @@
+/Users/asifhajizade/Desktop/Front to back/Front to back/bin/Debug/net10.0/appsettings.Development.json
+/Users/asifhajizade/Desktop/Front to back/Front to back/bin/Debug/net10.0/appsettings.json
+/Users/asifhajizade/Desktop/Front to back/Front to back/bin/Debug/net10.0/Front to back.staticwebassets.runtime.json
+/Users/asifhajizade/Desktop/Front to back/Front to back/bin/Debug/net10.0/Front to back.staticwebassets.endpoints.json
+/Users/asifhajizade/Desktop/Front to back/Front to back/bin/Debug/net10.0/Front to back
+/Users/asifhajizade/Desktop/Front to back/Front to back/bin/Debug/net10.0/Front to back.deps.json
+/Users/asifhajizade/Desktop/Front to back/Front to back/bin/Debug/net10.0/Front to back.runtimeconfig.json
+/Users/asifhajizade/Desktop/Front to back/Front to back/bin/Debug/net10.0/Front to back.dll
+/Users/asifhajizade/Desktop/Front to back/Front to back/bin/Debug/net10.0/Front to back.pdb
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/Front to back.GeneratedMSBuildEditorConfig.editorconfig
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/Front to back.AssemblyInfoInputs.cache
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/Front to back.AssemblyInfo.cs
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/Front to back.csproj.CoreCompileInputs.cache
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/Front to back.MvcApplicationPartsAssemblyInfo.cache
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/Front to back.RazorAssemblyInfo.cache
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/Front to back.RazorAssemblyInfo.cs
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/scopedcss/bundle/Front to back.styles.css
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/compressed/qn2cj0get7-{0}-zuvuklkj3l-zuvuklkj3l.gz
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/compressed/33abv3nv8b-{0}-rf9f4pws8w-rf9f4pws8w.gz
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/compressed/gh2tbyjrqj-{0}-pbup2pr0gb-pbup2pr0gb.gz
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/compressed/94pbs2qma5-{0}-0ezrc3ek9g-0ezrc3ek9g.gz
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/compressed/k4hkl198qg-{0}-yahiwgkxwu-yahiwgkxwu.gz
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/compressed/4eqrmdzcln-{0}-ikbvthl94z-ikbvthl94z.gz
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/compressed/68frx8cn5w-{0}-95dnrx32fu-95dnrx32fu.gz
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/compressed/ngygscr07s-{0}-0h1hq80lqs-0h1hq80lqs.gz
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/staticwebassets.build.json
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/staticwebassets.development.json
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/swae.build.ex.cache
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/Front to back.dll
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/refint/Front to back.dll
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/Front to back.pdb
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/Front to back.genruntimeconfig.cache
+/Users/asifhajizade/Desktop/Front to back/Front to back/obj/Debug/net10.0/ref/Front to back.dll
